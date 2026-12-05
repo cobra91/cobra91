@@ -12,6 +12,6 @@ Rig: Ryzen 7 9800X3D · RTX 5080 16 GB + RTX 4060 Ti 16 GB · 96 GB DDR5
 
 **🛠️ Open source**
 - Maintainer of [better-ccusage](https://github.com/cobra91/better-ccusage), a multi-provider token-usage analyzer
-- ⚡ Engine contributor: Strata (dual-GPU peer experts #7310, IQ2 on 16 GB #7896), PolyStrata, Basalt, Maya
+- ⚡ Engine contributor: Strata (dual-GPU peer experts #7310, IQ2 on 16 GB #7896), PolyStrata ink2 implementation, Basalt added peer support, Maya
 
 🐦 [@cobrax91310](https://x.com/cobrax91310)
